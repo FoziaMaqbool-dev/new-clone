@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Chat Studio",
+  "description": "A sleek, modern chat interface designed to replicate the experience of interacting with advanced AI models. It features real-time streaming responses and a clean, user-friendly design, powered by the Google Gemini API.",
+  "requestFramePermissions": []
+}
